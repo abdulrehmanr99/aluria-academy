@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia International Academy",
+  "description": "International primary academy for Grades 1–6 serving families across the UK and Africa with inquiry-led academics, arts, robotics, and holistic student development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
